@@ -11,6 +11,7 @@ body {
     justify-content: center;
     align-items: center;
     height: 100vh;
+    padding: 20px; /* Added for small screen breathing space */
 }
 
 .container {
@@ -68,14 +69,15 @@ body {
     color: white;
     font-size: 20px;
 }
-.forget-password{
+
+.forget-password {
     padding-left: 20px;
     color: #eee;
     font-size: 15px;
     margin-top: 30px;
 }
 
-.forget-password span{
+.forget-password span {
     color: #2289e9;
     cursor: pointer;
 }
@@ -86,7 +88,8 @@ body {
     margin-top: 40px;
 }
 
-.signup, .login {
+.signup,
+.login {
     flex: 1;
     text-align: center;
     padding: 15px;
@@ -99,10 +102,86 @@ body {
     transition: 0.3s ease;
 }
 
-.signup:hover, .login:hover {
+.signup:hover,
+.login:hover {
     background-color: #6e4bb6;
 }
-.gray{
+
+.gray {
     background-color: #eaeaea;
     color: #1f1f1f;
+}
+
+/* ----------- RESPONSIVE DESIGN ----------- */
+
+@media (max-width: 768px) {
+    .container {
+        width: 90%;
+        height: auto;
+        padding: 25px 30px;
+    }
+
+    .text {
+        font-size: 34px;
+    }
+
+    .input {
+        height: 55px;
+    }
+
+    .input input {
+        font-size: 15px;
+    }
+
+    .forget-password {
+        font-size: 14px;
+    }
+
+    .signup,
+    .login {
+        padding: 12px;
+        margin: 0 5px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        width: 100%;
+        height: auto;
+        padding: 20px;
+    }
+
+    .text {
+        font-size: 28px;
+    }
+
+    .submit-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .signup,
+    .login {
+        margin: 0;
+        width: 100%;
+    }
+
+    .input {
+        height: 50px;
+        padding: 0 15px;
+    }
+
+    .icon {
+        font-size: 18px;
+    }
+
+    .input input {
+        font-size: 14px;
+    }
+
+    .forget-password {
+        padding-left: 10px;
+        font-size: 13px;
+        text-align: center;
+    }
 }
